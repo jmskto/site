@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+     font-family: "Bungee", sans-serif;
+     text-decoration: none;
+}
+#cabeçalho{
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    width: 100%;
+    height: 173px;
+}
+#list1{
+    display: flex;
+    flex-direction: column;
+}
+ul a{
+    list-style: none;
+    text-decoration: none;
+}
+
+.opções{
+    color: orangered;
+    font-size: 24px;
+    list-style: none;
+    padding-top: 15px;
+}
+.mskto1{
+    width: 170px;
+    margin-left: 670px;
+}
+.icon1{
+    width: 50px;
+    height: 50px;
+    margin-top: 50px;
+    margin-left: 600px;
+}
+.icon2{
+    width: 50px;
+    height: 50px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.icon3{
+    width: 50px;
+    height: 50px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+#promoçao{
+    text-align: center;
+    color: orangered;
+}
+.airmax{
+    width: 300px;
+    height: 300px;
+}
+#laranja{
+    color: orangered;
+}
+
+main {
+    padding: 0 12vw 0 12vw;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.produto {
+    width: 100%;
+    height: 500px;
+    display: grid;
+    grid-template-rows: 5fr 1.8fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    align-content: center;
+
+}
+
+.produto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#off{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    color: orangered;
+}
+
+#off span{
+    text-decoration: line-through;
+    color: rgb(255, 129, 84);
+}
+
+.promocao {
+    text-decoration: line-through;
+}
+#preco{
+    width: 100%;
+    color: orangered;
+    text-align: center;
+    font-size: 24px;
+}
+#detail{
+    background-color: black;
+    width: 100%;
+    height: 10px;
+}
+.orang{
+    width: 100%;
+    height: 600px;
+    background-color: orange;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 55px;
+    
+}
+.politicas{
+    display: grid;
+    grid-template-rows: 1fr 0.3fr 0.3fr 0.3fr 0.3fr;
+    justify-items: center;
+    align-content: center;
+    margin-bottom: 170px;
+}
+#pol{
+    font-size: 24px;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+}
+.informações{
+    display: grid;
+    grid-template-rows: 1fr 0.3fr 0.3fr 0.3fr;
+    justify-items: center;
+    align-content: center;
+    margin-bottom: 200px;
+}
+#info{
+    font-size: 24px;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+}
+
+.contato{
+    display: grid;
+    grid-template-rows: 1fr 0.3fr 0.6fr 0.3fr 0.7fr;
+    justify-items: center;
+    align-content: center;
+    margin-bottom: 150px;
+}
+#cont{
+    font-size: 24px;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+}
+#mail{
+    font-size: 24px;
+}
+#tel{
+    font-size: 24px;
+}
+.icones{
+    margin-top: 450px;
+}
+#rede{
+    width: 48px;
+    height: 48px;
+    margin: 35px;
+}

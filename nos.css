@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+     font-family: "Bungee", sans-serif;
+     text-decoration: none;
+     background-color: black;
+    }
+#cabeça{
+    display: flex;
+    flex-direction: row;
+    background-color: orange;
+    width: 100%;
+    height: 173px;
+}
+.msktoo{
+    width: 200px;
+    height: 200px;
+    margin-left: 50px;
+}
+.who{
+    margin-left: 30%;
+    margin-top: 60px;
+}
+.textao{
+    margin-left: 250px;
+    width: 75%;
+    height: 50%;
+    color: orangered;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 100px;
+    
+}
+.orang{
+    color: orangered;
+    width: 100%;
+    height: 600px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 55px;
+    margin-top: 300px;
+    
+}
+.politicas{
+    display: grid;
+    grid-template-rows: 1fr 0.3fr 0.3fr 0.3fr 0.3fr;
+    justify-items: center;
+    align-content: center;
+    margin-bottom: 170px;
+}
+#pol{
+    font-size: 24px;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+}
+.informações{
+    display: grid;
+    grid-template-rows: 1fr 0.3fr 0.3fr 0.3fr;
+    justify-items: center;
+    align-content: center;
+    margin-bottom: 200px;
+}
+#info{
+    font-size: 24px;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+}
+
+.contato{
+    display: grid;
+    grid-template-rows: 1fr 0.3fr 0.6fr 0.3fr 0.7fr;
+    justify-items: center;
+    align-content: center;
+    margin-bottom: 150px;
+}
+#cont{
+    font-size: 24px;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+}
+#mail{
+    font-size: 24px;
+}
+#tel{
+    font-size: 24px;
+}
+.icones{
+    margin-top: 450px;
+}
+#rede{
+    width: 48px;
+    height: 48px;
+    margin: 35px;
+}
